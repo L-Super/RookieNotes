@@ -47,6 +47,43 @@
     margin-right: auto;
 }
 
+.obsidian-git-commit-message-shortcut {
+    margin-inline-start: 0.5em;
+    padding: 0 0.3em;
+    border: 1px solid currentColor;
+    border-radius: var(--radius-s);
+    background: transparent;
+    box-shadow: none;
+    color: inherit;
+    font-family: inherit;
+    font-size: 0.85em;
+    opacity: 0.75;
+}
+
+.obsidian-git-commit-files {
+    margin-bottom: var(--size-4-3);
+    font-size: var(--font-ui-small);
+}
+
+.obsidian-git-commit-files summary {
+    cursor: var(--cursor);
+}
+
+.obsidian-git-commit-files ul {
+    max-height: min(10em, 25vh);
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+    margin: var(--size-4-1) 0 0;
+    padding-inline-start: 1.5em;
+    color: var(--text-muted);
+}
+
+.obsidian-git-commit-message-input {
+    width: 100%;
+    min-height: 8em;
+    resize: vertical;
+}
+
 .obsidian-git-disabled {
     opacity: 0.5;
 }
@@ -68,6 +105,26 @@
     text-align: start;
     white-space: pre-wrap;
     max-width: min(480px, 90vw);
+}
+
+.obsidian-git-statusbar-conflict-indicator,
+.obsidian-git-statusbar-paused-indicator,
+.obsidian-git-statusbar-icon {
+    float: left;
+}
+
+.obsidian-git-statusbar-text {
+    float: right;
+    margin-left: 5px;
+}
+
+.obsidian-git-statusbar-conflict {
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.obsidian-git-statusbar-paused {
+    margin-right: 5px;
 }
 
 /* Limits the scrollbar to the view body */
@@ -603,6 +660,10 @@ which itself is adapted from the diff2html library with the following original l
 
 /* ====================== Line Authoring Information ====================== */
 
+.markdown-source-view.mod-cm6 .cm-gutters.obsidian-git-line-author-gutters {
+    margin-left: unset;
+}
+
 .cm-gutterElement.obs-git-blame-gutter {
     /* Add background color to spacing inbetween and around the gutter for better aesthetics */
     border-width: 0px 2px 0.2px;
@@ -637,6 +698,10 @@ which itself is adapted from the diff2html library with the following original l
 .git-unified-diff-view,
 .git-split-diff-view .cm-insertedLine .cm-changedText {
     background-color: #22bb2230;
+}
+
+.git-obscure-prompt .git-show-password {
+    margin-right: 32px;
 }
 
 .git-obscure-prompt[git-is-obscured="true"] #git-show-password:after {
@@ -906,4 +971,21 @@ div:hover > .git-gutter-marker.git-changedelete {
 
 .is-mobile .git-conflict-actions-widget .nav-action-button {
     flex: 1 1 auto;
+}
+
+.git-clone-form label {
+    display: block;
+    margin-top: var(--size-4-3);
+}
+
+.git-clone-form input[type="text"],
+.git-clone-form select {
+    display: block;
+    width: 100%;
+    margin-top: var(--size-4-1);
+}
+
+.git-clone-form div.mod-warning {
+    color: var(--text-error);
+    margin-top: var(--size-4-2);
 }
