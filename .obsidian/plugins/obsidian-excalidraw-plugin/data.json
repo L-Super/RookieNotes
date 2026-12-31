@@ -6,7 +6,7 @@
   "aiDefaultImageGenerationModel": "dall-e-3",
   "aiDefaultMaxOutgoingTokens": 0,
   "aiDefaultMaxResponseTokens": 0,
-  "aiDefaultMultimodalModel": "gpt-5-mini",
+  "aiDefaultMultimodalModel": "gpt-6.1-terra",
   "aiDefaultTextModel": "gpt-3.5-turbo-1106",
   "aiEnabled": true,
   "aiImageModelConfigs": {
